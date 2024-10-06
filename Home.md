@@ -18,6 +18,7 @@ The Damage Tracker plugin for Minecraft allows to track the damage players deal 
 # Commands and Permissions:
 
 **/damagetracker reload:** Allows reloading the DamageTracker plugin.
+
 **Permission:** damagetracker.reload
 
 
