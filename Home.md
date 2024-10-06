@@ -9,13 +9,13 @@ The Damage Tracker plugin for Minecraft allows to track the damage players deal 
 
 **Customizable Messages:** The format and content of the victory messages can be adjusted in config.yml.
 
-### Integrations:
+# Integrations:
 
 **Vault Support:** If the Vault plugin is installed, the player’s prefix will be displayed in the leaderboard.
 
 **LuckPerms Support:** If LuckPerms is installed, player prefixes from LuckPerms will also be shown.
 
-### Commands and Permissions:
+# Commands and Permissions:
 
 **/damagetracker reload:** Allows reloading the DamageTracker plugin.
 **Permission:** damagetracker.reload
