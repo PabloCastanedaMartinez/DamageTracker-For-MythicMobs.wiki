@@ -1,2 +1,1 @@
-**Introduction**\n
-The Damage Tracker plugin for Minecraft allows server admins to track the damage players deal to bosses and display the top damage dealers at the end of a fight. Players' rankings are shown in chat with customizable messages and formats.
+The Damage Tracker plugin for Minecraft allows to track the damage players deal to MythicMobs bosses and display the top damage dealers at the end of a fight. Players rankings are shown in chat with customizable messages and formats.
